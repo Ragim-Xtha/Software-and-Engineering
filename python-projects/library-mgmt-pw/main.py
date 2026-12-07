@@ -6,7 +6,7 @@ from datetime import datetime
 
 
 class Library:
-    database = "data/library.json"
+    database = "library.json"
     data = {"books": [] , "members":[]}
 
     #load existing data to Json or create your json 
@@ -154,19 +154,18 @@ hello = Library()
 
 while True:
     print("="*50)
-    print("Welcome to:")
-    print("| Library Management System |")
+    print("Library Management System")
     print("="*50)
     print("1. Add Book")
     print("2. List Books")
-    print("3. Add New Members")
-    print("4. List All members")
+    print("3. Add Members")
+    print("4. List members")
     print("5. Borrow Book")
     print("6. Return Book")
     print("0. Exit the portal")
     print("-"*50)
 
-    choice = input("What task you want to do:  ")
+    choice = input("What task you want to do ")
 
     if choice == "1":
         hello.add_book()

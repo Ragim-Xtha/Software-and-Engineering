@@ -7,7 +7,7 @@ from pathlib import Path
 from datetime import datetime
 
 # ---------- Config ----------
-DATABASE = Path("data/library.json")
+DATABASE = Path("library.json")
 
 # ---------- Helpers ----------
 def gen_id(prefix="B"):
@@ -250,7 +250,7 @@ elif menu == "Return Book":
                             book_list[0]["available_copies"] = book_list[0].get("available_copies", 0) + 1
                         save_data(data)
                         st.success(f"Returned: {selected['title']}")
-                        st.experimental_rerun()
+                        st.rerun()
                     else:
                         st.error("Invalid selection")
 
